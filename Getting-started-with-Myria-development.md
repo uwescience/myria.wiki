@@ -3,7 +3,7 @@ This page explains how to get started with Myria development using GitHub, Git, 
 # 1) GitHub setup
 
 ### Create an account
-To participate in this project, you'll need a GitHub account. If you don't already have one, proceed to <https://github.com/signup/free>. Then [send Dan H](mailto:dhalperi@cs.washington.edu) your GitHub username so he can add you to the project.
+To participate in this project, you'll need a GitHub account. If you don't already have one, proceed to <https://github.com/signup/free>. Then [fork Myria](https://github.com/uwescience/myria/fork) to create a copy of the codebase in your account.
 
 ### Create and upload SSH public keys
 Life is generally easier if you can use to pull (download) and push (upload) changes from/to GitHub without logging in every time. To do so, you'll want to create a public/private keypair and upload the public key to GitHub.
@@ -74,13 +74,13 @@ We use a number of Eclipse plugins that help us find bugs and other problems in 
 
 # 5) Clone the code from GitHub
 
-If you visit the project page, <https://github.com/uwescience/myria>, a prominent box in the top-center of the screen shows the repository address. Generally, it defaults to HTTP, but we want to use SSH so that we do not need to authenticate every time. (See step 1 above). Push the SSH button and then copy the resulting URL.
+Navigate to your personal copy of the Myria codebase, usually at <https://github.com/uwescience/myria> where you substitute your user name for `uwescience`. On that project page, a prominent box in the top-center of the screen shows the repository address. Generally, it defaults to HTTP, but we want to use SSH so that we do not need to authenticate every time. (See step 1 above). Push the SSH button and then copy the resulting URL.
 
-(The repository SSH URL should be `git@github.com:uwescience/myria.git`, but go make sure you can find it yourself.)
+(The repository SSH URL should be `git@github.com:<your user name>/myria.git`, but go make sure you can find it yourself.)
 
 Then you can clone it using the command line:
 
-    $ git clone git@github.com:uwescience/myria.git
+    $ git clone git@github.com:<your user name>/myria.git
     Cloning into 'myria'...
     remote: Counting objects: 2208, done.
     remote: Compressing objects: 100% (585/585), done.
