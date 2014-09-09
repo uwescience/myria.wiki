@@ -1,4 +1,6 @@
-# Overview
+# Overview of the architecture
+
+* Design philosophy?
 
 # Components
 
