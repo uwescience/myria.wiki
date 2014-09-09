@@ -6,4 +6,16 @@
 
 * [[MyriaX Query Plans]]
 
+* [[Special Features]]
+    * [[Expression library]]
+    * [[Profiler]]
+    * [[StatefulApply]]
+    * [[UserDefinedAggregates]]
+
 * [[MyriaX Query Execution]]
+    * [[Tuple batches]]
+    * [[Control flow]]
+    * [[EOS/EOI semantics]]
+    * [[Memory management]]
+    * [[Networking layer]]
+    * [[Failure handling]]
