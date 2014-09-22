@@ -1,3 +1,5 @@
+[TOC]
+
 # Overview of the architecture
 
 * Design philosophy?
