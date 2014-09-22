@@ -10,6 +10,22 @@ The MyriaX execution layer is modeled after the [Actor Model](http://en.wikipedi
 
 * [[MyriaX Query Plans]]
 
+* [[Special Features]]
+    * [[Expression library]]
+    * [[Profiler]]
+    * [[StatefulApply]]
+    * [[UserDefinedAggregates]]
+
+* [[MyriaX Query Execution]]
+    * [[Tuple batches]]
+    * [[Control flow]]
+    * [[EOS/EOI semantics]]
+    * [[Memory management]]
+    * [[Networking layer]]
+    * [[Failure handling]]
+
+Query Execution
+-------------
 
 ### Operators: data processing units
 Operators are MyriaX's data processing units. Each operator has a set of children operators (may be 0). Relational data (in format of TupleBatch) are drawn from the children operators (i.e. the inputs of the operator). Output relational data can be drawn by calling
@@ -181,21 +197,6 @@ When a LocalFragment executed a round (i.e. a call of fetchNextReady on the root
 
 ### Scheduling
 Currently there are no schedulers in Myria. Once a LocalFragment gets executed, it keeps executing until it yields. And also if there is a set of LocalFragments waiting for execution, and now a execution thread becomes free, it is not defined which waiting LocalFragment should get executed.
-
-
-* [[Special Features]]
-    * [[Expression library]]
-    * [[Profiler]]
-    * [[StatefulApply]]
-    * [[UserDefinedAggregates]]
-
-* [[MyriaX Query Execution]]
-    * [[Tuple batches]]
-    * [[Control flow]]
-    * [[EOS/EOI semantics]]
-    * [[Memory management]]
-    * [[Networking layer]]
-    * [[Failure handling]]
 
 IPC
 -------------
