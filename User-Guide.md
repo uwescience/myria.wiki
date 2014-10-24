@@ -1,6 +1,6 @@
 * Overview
 
-* Language
+* [[MyriaL Language Reference]]
 
 * Debugging
 
