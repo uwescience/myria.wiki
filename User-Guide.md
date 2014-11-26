@@ -2,6 +2,6 @@
 
 * [[MyriaL Language Reference]]
 
-* Debugging
+* Debugging (for some miscellaneous database scripts, go to https://github.com/uwdb/misc-scripts/tree/master)
 
 * ...
