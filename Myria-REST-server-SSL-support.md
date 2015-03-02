@@ -8,6 +8,9 @@ Myria supports SSL for the REST server. The configuration is done via the sqlite
 1. (Maybe optional) UW uses InCommon certificates. Many clients want to see the entire certificate chain, which necessitates combining the InCommon certificate itself with ours. First, I pulled the InCommon CA cert out of my local Keychain.
     in `Keychain.app`: login > certificate, grab InCommon CA > export items > InCommon.pem
 
+1a: I used Qualsys SSL Labs to verify that I had done this correctly. It took me a *long* time.
+    https://www.ssllabs.com/ssltest/analyze.html?d=demo.myria.cs.washington.edu&latest
+
 2. Combine the InCommon cert with the host cert, for both the MyriaX `REST` server and the Google AppEngine `demo` server:
     cat InCommon\ Server\ CA.pem /Volumes/myria/rest.myria.cs.washington.edu.crt > both_rest_certs.pem
     cat InCommon\ Server\ CA.pem /Volumes/myria/demo.myria.cs.washington.edu.crt > both_demo_certs.pem -- for google app engine
