@@ -110,7 +110,14 @@ Then use `gradlew` to make the Eclipse `.classpath` file ( `gradlew` is a `gradl
 
 File > Import > Existing projects into workspace
 
-# 8) Troubleshooting
+# 8) Contributing
+
+If you intend to contribute to Myria, please ensure that your PRs:
+
+1. Do not introduce any new Java or Checkstyle warnings in Eclipse, unless you are willing to argue why they can be safely ignored.
+2. Meet [Google's Java Style guide](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html).
+
+# 9) Troubleshooting
 
 If you are experiencing erratic behaviour or Eclipse with many errors, try the following:
 
