@@ -57,7 +57,7 @@ A RootOperator is an operator without parent. Each operator tree must be rooted 
 LeafOperator are the leafs of operator trees. There are also several implementations of LeafOperator, including DbScan which scans relational data from database tables, FileScan which scans relational data from local data files.
 
 #### States
-Each Operator has a EOS state variable. An Operator should execute and process data only if the EOS state is not true. If the EOS state becomes true, the Operator no longer process any data. It may still return data because it may maintain an output data buffer.
+Each Operator has a EOS (end of stream) state variable. An Operator should execute and process data only if the EOS state is not true. If the EOS state becomes true, the Operator no longer processes any data. It may still return data because it may maintain an output data buffer.
 
 
 ### Operator trees: execution units
