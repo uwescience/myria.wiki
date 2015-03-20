@@ -29,7 +29,7 @@ Query Execution
 
 ### Operators: data processing units
 Operators are MyriaX's data processing units. Each operator has a set of children operators (may be 0). Relational data (in format of TupleBatch) are drawn from the children operators (i.e. the inputs of the operator). Output relational data can be drawn by calling
- > Operator.fetchNextReady().
+ > Operator.nextReady().
 
 Each operator can have a set of children operators, but only one or zero parent operator. In this way, operators can be linked together to form an operator tree. 
 
